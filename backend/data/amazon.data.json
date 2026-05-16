@@ -1,0 +1,30 @@
+[
+  {
+    "id": 1,
+    "review": "Excellent product, build quality is amazing!",
+    "stars": 5,
+    "date": "2026-04-20",
+    "reviewer": "Rahul Sharma"
+  },
+  {
+    "id": 1,
+    "review": "Good but a bit overpriced.",
+    "stars": 4,
+    "date": "2026-04-18",
+    "reviewer": "Ankit Verma"
+  },
+  {
+    "id": 2,
+    "review": "Stopped working after 2 weeks.",
+    "stars": 1,
+    "date": "2026-04-15",
+    "reviewer": "Priya Singh"
+  },
+  {
+    "id": 3,
+    "review": "Average performance, expected better.",
+    "stars": 3,
+    "date": "2026-04-10",
+    "reviewer": "Neha Kapoor"
+  }
+]

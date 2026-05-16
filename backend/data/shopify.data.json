@@ -1,0 +1,38 @@
+[
+  {
+    "pid": 1,
+    "comment": "Loved the design and usability.",
+    "score": 5,
+    "created_at": "April 22, 2026",
+    "customer": {
+      "name": "Emily Johnson"
+    }
+  },
+  {
+    "pid": 2,
+    "comment": "Not worth the money.",
+    "score": 2,
+    "created_at": "April 20, 2026",
+    "customer": {
+      "name": "Michael Brown"
+    }
+  },
+  {
+    "pid": 3,
+    "comment": "Works as expected, satisfied.",
+    "score": 4,
+    "created_at": "April 19, 2026",
+    "customer": {
+      "name": "Sophia Davis"
+    }
+  },
+  {
+    "pid": 3,
+    "comment": "Customer support was helpful.",
+    "score": 5,
+    "created_at": "April 18, 2026",
+    "customer": {
+      "name": "Daniel Wilson"
+    }
+  }
+]

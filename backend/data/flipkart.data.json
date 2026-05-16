@@ -1,0 +1,30 @@
+[
+  {
+    "productId": 1,
+    "reviewText": "Packaging was damaged but product works fine.",
+    "rating": 3,
+    "reviewDate": "21-04-2026",
+    "user": "Sourav Das"
+  },
+  {
+    "productId": 2,
+    "reviewText": "Very poor quality, not recommended.",
+    "rating": 1,
+    "reviewDate": "19-04-2026",
+    "user": "Amit Roy"
+  },
+  {
+    "productId": 2,
+    "reviewText": "Decent for the price.",
+    "rating": 3,
+    "reviewDate": "17-04-2026",
+    "user": "Ritika Sen"
+  },
+  {
+    "productId": 3,
+    "reviewText": "Fast delivery and good packaging.",
+    "rating": 4,
+    "reviewDate": "16-04-2026",
+    "user": "Karan Mehta"
+  }
+]
